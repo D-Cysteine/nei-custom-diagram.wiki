@@ -1,6 +1,6 @@
 # Suggestions!
 
- * Suggestions here too: https://github.com/GTNewHorizons/GT-New-Horizons-Modpack/issues/7916
+ * Suggestions here too: https://github.com/GTNewHorizons/GT-New-Horizons-Modpack/issues/7916#issuecomment-906871248
  * GT circuits (maybe also include tiers of diodes, resistors, transistors, capacitors, etc.)
    * https://gtnh.miraheze.org/wiki/GT_Circuits
    * Also need to indicate cleanroom / low-gravity recipes
