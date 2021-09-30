@@ -4,7 +4,7 @@
  * Hold `<Ctrl>` to fast-forward cycling through components. Hold `<Ctrl> + <Shift>` to cycle backwards through components.
    * This feature can be disabled in the config.
  * For certain tooltips, hold `<Shift>` to display additional information.
- * Diagrams can be configured to show or hide themselves based on whether `<Ctrl>` or `<Shift>` is held down while looking up a component in NEI.
+ * Diagrams can be configured to show or hide themselves depending on whether `<Ctrl>` or `<Shift>` is held down while looking up a component in NEI.
 
 ### Mouse
 
