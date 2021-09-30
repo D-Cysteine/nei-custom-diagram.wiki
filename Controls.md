@@ -5,6 +5,8 @@
    * This feature can be disabled in the config.
  * For certain tooltips, hold `<Shift>` to display additional information.
  * Diagrams can be configured to show or hide themselves based on whether `<Ctrl>` or `<Shift>` is held down while looking up a component in NEI.
+   * Note that NEI treats `<Shift> + R` (or whichever key you have bound to recipe lookup) as a usage lookup instead.
+     `<Shift> + (left click)` works normally though.
 
 ### Mouse
 
