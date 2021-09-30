@@ -1,5 +1,3 @@
-# Controls
-
 ### Keyboard
 
  * Hold `<Shift>` to pause cycling through components.
