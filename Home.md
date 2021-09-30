@@ -5,6 +5,7 @@ It is designed for the [GTNH modpack](https://github.com/GTNewHorizons/GT-New-Ho
 but should work elsewhere too, though some diagrams may not work.
 
 ### Dependencies
+
  * *[Required]* **Minecraft** `1.7.10`
  * *[Required]* **Forge** `10.13.4.1614`
  * *[Required]* [**NotEnoughItems**](https://github.com/GTNewHorizons/NotEnoughItems) `1.7.10-2.1.13-GTNH` or later
