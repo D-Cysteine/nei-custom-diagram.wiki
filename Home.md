@@ -1,19 +1,26 @@
-# Suggestions!
+# NEI Custom Diagram
 
- * Suggestions here too: https://github.com/GTNewHorizons/GT-New-Horizons-Modpack/issues/7916#issuecomment-906871248
- * GT circuits (maybe also include tiers of diodes, resistors, transistors, capacitors, etc.)
-   * https://gtnh.miraheze.org/wiki/GT_Circuits
-   * Also need to indicate cleanroom / low-gravity recipes
- * GT machine parts (pumps, conveyor belts, robot arms)
- * Multiblocks (maybe just show component blocks? The larger multiblocks probably won't fit into the NEI page)
+**NEI Custom Diagram** is a framework for creating custom diagrams for NEI.\
+It is designed for the [GTNH modpack](https://github.com/GTNewHorizons/GT-New-Horizons-Modpack),
+but should work elsewhere too, though some diagrams may not work.
 
- * Tinker's Construct diagrams? One per material:
-   * Showing parts of that material
-   * Maybe basic material properties in a mouse-over info button? Also show raw material item (ingot)
-   * Icons at top for how to craft (parts table, casting, extruder)
-   * Show which parts are not craftable (mainly for low-tier parts table materials, some parts cannot be crafted)
- * Also one per tinker's part:
-   * Showing that part in all materials. Maybe mouse-over shows the raw material item (ingot), as well as how to craft?
-   * Can select which attribute to sort by, and will sort the materials by that attribute
+### Dependencies
+ * *[Required]* **Minecraft** `1.7.10`
+ * *[Required]* **Forge** `10.13.4.1614`
+ * *[Required]* [**NotEnoughItems**](https://github.com/GTNewHorizons/NotEnoughItems) `1.7.10-2.1.13-GTNH` or later
+ * *[Optional]* [**GregTech 5U GTNH Edition**](https://github.com/GTNewHorizons/GT5-Unofficial)
+ * *[Optional]* [**Bartworks**](https://github.com/GTNewHorizons/bartworks)
+ * *[Optional]* [**DetravScannerMod**](https://github.com/GTNewHorizons/DetravScannerMod)
+ * *[Optional]* [**EnderStorage**](https://github.com/GTNewHorizons/EnderStorage)
 
- * Some way to pre-select other NEI handlers. Like when looking up a plate from the GT material parts diagram, we probably don't want to get the material parts diagram pre-selected again since we were just looking at it. This happens because the custom diagrams get registered early in NEI, so they show up first in the tabs list, but we don't want to move them to the very end either. Seems like it might be tricky to do.
+### Installation
+
+You can find the latest release [here](https://github.com/D-Cysteine/nei-custom-diagram/releases).
+You can also find NEI there, if you don't have it already.\
+Just add the `.jar` to your `mods/` folder (and NEI as well if you need it), and you should be good to go!
+
+### Usage information
+
+ * [[Diagrams|diagrams]]
+ * [[Controls|controls]]
+ * [[Config|config]]
