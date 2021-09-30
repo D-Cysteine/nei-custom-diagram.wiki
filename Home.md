@@ -1,5 +1,3 @@
-# NEI Custom Diagram
-
 **NEI Custom Diagram** is a framework for creating custom diagrams for NEI.\
 It is designed for the [GTNH modpack](https://github.com/GTNewHorizons/GT-New-Horizons-Modpack),
 but should work elsewhere too, though some diagrams may not work.
@@ -22,6 +20,6 @@ Just add the `.jar` to your `mods/` folder (and NEI as well if you need it), and
 
 ### Usage information
 
- * [[Diagrams|diagrams]]
- * [[Controls|controls]]
- * [[Config|config]]
+ * [[Diagrams]]
+ * [[Controls]]
+ * [[Config]]
