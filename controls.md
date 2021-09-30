@@ -1,6 +1,7 @@
 # Controls
 
 ### Keyboard
+
  * Hold `<Shift>` to pause cycling through components.
  * Hold `<Ctrl>` to fast-forward cycling through components. Hold `<Ctrl> + <Shift>` to cycle backwards through components.
    * This feature can be disabled in the config.
@@ -8,6 +9,7 @@
  * Diagrams can be configured to show or hide themselves based on whether `<Ctrl>` or `<Shift>` is held down while looking up a component in NEI.
 
 ### Mouse
+
 While hovering over the diagram:
  * If the diagram is too large to fit in the NEI window, then the scroll wheel can be used to scroll the diagram up or down.
    * The scroll speed is adjustable in the config.
