@@ -17,5 +17,5 @@ While hovering over the diagram:
    * This feature can be disabled in the config, to prevent accidentally scrolling through pages when you meant to scroll up or down.
  * Hold `<Shift>` and scroll to scroll through cycling components.
 
-While hovering over the page display:
+While hovering over the page indicator at the top:
  * The scroll wheel will have its default NEI behavior of scrolling through pages.
