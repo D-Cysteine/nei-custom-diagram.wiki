@@ -47,7 +47,7 @@ Requires mod: **GregTech 5U GTNH Edition**
 
 [[/images/GregTechMaterialParts.png]]
 
-This diagram displays commonly-used items and fluids for a GregTech material.
+This diagram displays commonly-used items and fluids for a GregTech material. It also displays blast furnace information, for materials that require a blast furnace to be smelted.
 
 ---
 
