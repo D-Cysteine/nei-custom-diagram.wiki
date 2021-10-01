@@ -54,7 +54,8 @@ This diagram displays commonly-used items and fluids for a GregTech material.
 ### GregTech Material Tools
 
 Default visibility: `ALWAYS_SHOWN`\
-Requires mod: **GregTech 5U GTNH Edition**
+Requires mod: **GregTech 5U GTNH Edition**\
+Optional mod: **DetravScannerMod**
 
 [[/images/GregTechMaterialTools.png]]
 
@@ -65,7 +66,8 @@ This diagram displays GregTech tools that are actually craftable for a GregTech 
 ### GregTech Ore Processing
 
 Default visibility: `ALWAYS_SHOWN`\
-Requires mod: **GregTech 5U GTNH Edition**
+Requires mod: **GregTech 5U GTNH Edition**\
+Optional mod: **Bartworks**
 
 [[/images/GregTechOreProcessing.png]]
 
@@ -77,7 +79,8 @@ Advanced processing steps are not shown directly in the diagram, but icons at th
 
 ### Forge Fluid Containers
 
-Default visibility: `DISABLED`
+Default visibility: `DISABLED`\
+Optional mod: **GregTech 5U GTNH Edition**
 
 [[/images/ForgeFluidContainers.png]]
 
