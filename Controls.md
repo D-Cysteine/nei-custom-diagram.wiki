@@ -3,7 +3,7 @@
  * Hold `<Shift>` to pause cycling through components.
  * Hold `<Ctrl>` to fast-forward cycling through components. Hold `<Ctrl> + <Shift>` to cycle backwards through components.
    * This feature can be disabled in the config.
- * For certain tooltips, hold `<Shift>` to display additional information.
+ * While mousing over components with NBT data, or that are part of a cycle, hold `<Shift>` to display additional information in the tooltip.
  * Diagrams can be configured to show or hide themselves depending on whether `<Ctrl>` or `<Shift>` is held down while looking up a component in NEI.
 
 ### Mouse
