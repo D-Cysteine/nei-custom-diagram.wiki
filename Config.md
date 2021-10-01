@@ -9,7 +9,7 @@ These options are all safe to change without requiring a restart.
    * Default value: `true`
  * **disable_page_scroll** *[boolean]*: If `true`, then scrolling through pages while mousing over the diagram will be disabled. You can still scroll through pages by mousing over the page indicator. This is useful if you scroll diagrams vertically often, and want to avoid accidentally scrolling through pages.
    * Default value: `false`
- * **scroll_speed** *[int]*: Sets how quickly diagrams will scroll vertically. Use a negative value to invert the scroll direction.
+ * **scroll_speed** *[int]*: Sets the diagram vertical scroll speed, in pixels. Use a negative value to invert the scroll direction.
    * Default value: `12`
  * **show_empty_diagrams** *[boolean]*: Enables showing empty (or mostly empty) diagrams. This is mostly useful for development or debugging.
    * Default value: `false`
@@ -17,7 +17,7 @@ These options are all safe to change without requiring a restart.
    * Default value: `false`
  * **show_stack_size_one** *[boolean]*: Enables always showing the stack size on item components, even if it's 1. This is useful for telling apart item stacks that explicitly have size 1 from item stacks that don't have a size set at all.
    * Default value: `false`
- * **tooltip_max_cycle_size** *[int]*: Sets the limit on how many components in a cycle will be shown in a tooltip when holding `<Shift>`. Set this to 0 to disable showing cycle components in tooltips.
+ * **tooltip_max_cycle_count** *[int]*: Sets the limit on how many components in a cycle will be shown in a tooltip when holding `<Shift>`. Set this to 0 to disable showing cycle components in tooltips.
    * Default value: `8`
 
 ### Diagram group visibility
