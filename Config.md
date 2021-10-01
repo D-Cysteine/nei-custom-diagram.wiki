@@ -17,7 +17,7 @@ These options are all safe to change without requiring a restart.
    * Default value: `false`
  * **show_stack_size_one** *[boolean]*: Enables always showing the stack size on item components, even if it's 1. This is useful for telling apart item stacks that explicitly have size 1 from item stacks that don't have a size set at all.
    * Default value: `false`
- * **tooltip_max_cycle_count** *[int]*: Sets the limit on how many components in a cycle will be shown in a tooltip when holding `<Shift>`. Set this to 0 to disable showing cycle components in tooltips.
+ * **tooltip_max_cycle_count** *[int]*: Sets the limit on how many components in a cycle will be shown in a tooltip when `<Shift>` is held. Set this to 0 to disable showing cycle components in tooltips.
    * Default value: `8`
 
 ### Diagram group visibility
