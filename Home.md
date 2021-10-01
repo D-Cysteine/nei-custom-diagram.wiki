@@ -20,6 +20,8 @@ Just add the `.jar` to your `mods/` folder (and NEI as well if you need it), and
 
 ### Usage information
 
+A note about terminology: *"component"* refers to an item or fluid that is being shown in a diagram.
+
  * [[Diagrams]]
  * [[Controls]]
  * [[Config]]
