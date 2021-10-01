@@ -5,7 +5,7 @@ You can also access the configuration in-game, via Forge's mod options menu, tho
 
 These options are all safe to change without requiring a restart.
 
- * **ctrl_fast_forward** *[boolean]*: Enables fast-forwarding through component cycles by holding `<Ctrl>`, and fast-forwarding backwards by holding `<Ctrl> + <Shift>`.
+ * **ctrl_fast_forward** *[boolean]*: Enables fast-forwarding through component cycles by holding `<Ctrl>`, and fast-forwarding backwards by holding `<Ctrl + Shift>`.
    * Default value: `true`
  * **disable_page_scroll** *[boolean]*: If `true`, then scrolling through pages while mousing over the diagram will be disabled. You can still scroll through pages by mousing over the page indicator. This is useful if you scroll diagrams vertically often, and want to avoid accidentally scrolling through pages.
    * Default value: `false`
