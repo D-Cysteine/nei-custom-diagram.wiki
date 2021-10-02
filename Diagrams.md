@@ -118,7 +118,7 @@ Requires mod: **GregTech 5U GTNH Edition**
 
 [[/images/GregTechOrePrefixes.png]]
 
-This diagram displays all GregTech ore prefixes for a selected item. This is mostly useful for recipe development, though you could use it as a more thorough but less structured version of the GregTech Material Parts diagram.
+This diagram displays all enabled GregTech ore prefixes for a GregTech material. This is mostly useful for recipe development, though you could use it as a more thorough but less structured version of the **GregTech Material Parts** diagram.
 
 ---
 
