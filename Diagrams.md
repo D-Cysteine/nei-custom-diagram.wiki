@@ -14,6 +14,8 @@ These diagrams are disabled by default:
  * [**GregTech Ore Prefixes**](#gregtech-ore-dictionary)
  * [**Debug Ruler**](#debug-ruler)
 
+---
+
 ### Ender Storage Chest Overview
 
 Default visibility: `ALWAYS_SHOWN`\
