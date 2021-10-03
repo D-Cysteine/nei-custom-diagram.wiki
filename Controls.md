@@ -14,7 +14,13 @@ While hovering over the diagram:
    * The scroll speed and direction are adjustable in the config.
  * If the diagram fits in the NEI window, then the scroll wheel will have its default NEI behavior of scrolling through pages.
    * This feature can be disabled in the config, to prevent accidentally scrolling through pages when you meant to scroll up or down.
- * Hold `<Shift>` and scroll to scroll through cycling components.
+ * Hold `<Shift>` and use the scroll wheel to scroll through cycling components.
+
+While hovering over the scrollbar:
+ * The scroll wheel will scroll the diagram up or down.
+ * Left click (do not hold or drag!) to activate the scrollbar. While the scrollbar is active, it will move with your mouse cursor.
+   * Left click again anywhere to de-activate the scrollbar.
+ * Right click (do not hold or drag!) to scroll the scrollbar to the mouse position without activating it.
 
 While hovering over the page indicator at the top:
  * The scroll wheel will have its default NEI behavior of scrolling through pages.
