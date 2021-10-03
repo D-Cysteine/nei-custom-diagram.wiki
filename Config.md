@@ -7,8 +7,11 @@ These options are all safe to change without requiring a restart.
 
  * **ctrl_fast_forward** *[boolean]*: Enables fast-forwarding through component cycles by holding `<Ctrl>`, and fast-forwarding backwards by holding `<Ctrl + Shift>`.
    * Default value: `true`
- * **disable_page_scroll** *[boolean]*: If `true`, then scrolling through pages while mousing over the diagram will be disabled. You can still scroll through pages by mousing over the page indicator. This is useful if you scroll diagrams vertically often, and want to avoid accidentally scrolling through pages.
+ * **disable_page_scroll** *[boolean]*: If `true`, then scrolling through pages while mousing over the diagram will be disabled. You can still scroll through pages by mousing over the page indicator. This is useful if you scroll diagrams vertically often, and want to avoid accidentally scrolling through pages. Note that diagram generation still only happens once, so after generation, you will have to restart the game to pick up any further changes to MineTweaker scripts.
    * Default value: `false`
+ * **generate_diagrams_on_client_connect** *[boolean]*: If `true`, then diagram generation will be delayed until the first time you join a world. This will ensure that diagram generation happens after MineTweaker scripts are run, so that diagrams reflect the modified recipes. This option is mostly useful for the **GregTech Recipe Debugger** diagram.
+   * Default value: `false`
+   * **Requires a Minecraft restart!**
  * **scroll_speed** *[int]*: Sets the diagram vertical scroll speed, in pixels. Use a negative value to invert the scroll direction.
    * Default value: `12`
  * **show_empty_diagrams** *[boolean]*: Enables showing empty (or mostly empty) diagrams. This is mostly useful for development or debugging.
