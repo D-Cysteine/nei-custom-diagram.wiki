@@ -87,7 +87,7 @@ Optional mod: **GregTech 5U GTNH Edition**
 
 [[/images/ForgeFluidContainers.png]]
 
-This diagram displays registered fluid containers, as well as fluid-related items (block form of the fluid, and GregTech fluid display item).
+This diagram displays registered fluid containers, as well as fluid-related items (block form of the fluid, and GregTech fluid display item). It will also display which fluids are supported by an empty fluid container.
 
 ---
 
