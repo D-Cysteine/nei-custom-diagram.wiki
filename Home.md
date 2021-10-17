@@ -25,3 +25,10 @@ A note about terminology: *"component"* refers to an item or fluid that is being
  * [[Diagrams]]
  * [[Controls]]
  * [[Config]]
+
+### Supported languages
+
+Language files can be found [here](https://github.com/D-Cysteine/nei-custom-diagram/tree/main/src/main/resources/assets/neicustomdiagram/lang).
+
+ * Chinese
+ * English
