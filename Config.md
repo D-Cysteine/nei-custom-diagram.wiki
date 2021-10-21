@@ -12,6 +12,10 @@ These options are all safe to change without requiring a restart.
  * **generate_diagrams_on_client_connect** *[boolean]*: If `true`, then diagram generation will be delayed until the first time you join a world. This will ensure that diagram generation happens after MineTweaker scripts are run, so that diagrams reflect the modified recipes. This option is mostly useful for the **GregTech Recipe Debugger** diagram.
    * Default value: `false`
    * **Requires a Minecraft restart!**
+ * **hard_disabled_diagram_groups** *[string list]*: A list of diagram group IDs which will be hard-disabled and not even initialized. This option is intended to fix compatibility with old versions of mods, which cause a crash during diagram group initialization due to being too old. You should not need to modify this option unless you are getting a crash.
+   * Default value: `[]`
+   * **Requires a Minecraft restart!**
+   * Entries in this option should have the form `neicustomdiagram.diagramgroup.<mod name>.<diagram group name>` (no spaces, all lower-case)
  * **scroll_speed** *[int]*: Sets the diagram vertical scroll speed, in pixels. Use a negative value to invert the scroll direction.
    * Default value: `12`
  * **show_empty_diagrams** *[boolean]*: Enables showing empty (or mostly empty) diagrams. This is mostly useful for development or debugging.
