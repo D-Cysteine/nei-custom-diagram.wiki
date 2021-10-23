@@ -30,7 +30,7 @@ A note about terminology: *"component"* refers to an item or fluid that is being
 
 Language files can be found [here](https://github.com/D-Cysteine/nei-custom-diagram/tree/main/src/main/resources/assets/neicustomdiagram/lang).
 
- * Chinese
+ * Chinese (a little outdated)
  * English
 
 Note that other languages are not yet supported by the config (file or in-game).
