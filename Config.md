@@ -9,8 +9,8 @@ These options are all safe to change without requiring a restart.
    * Default value: `true`
  * **disable_page_scroll** *[boolean]*: If `true`, then scrolling through pages while mousing over the diagram will be disabled. You can still scroll through pages by mousing over the page indicator. This is useful if you scroll diagrams vertically often, and want to avoid accidentally scrolling through pages. Note that diagram generation still only happens once, so after generation, you will have to restart the game to pick up any further changes to MineTweaker scripts.
    * Default value: `false`
- * **generate_diagrams_on_client_connect** *[boolean]*: If `true`, then diagram generation will be delayed until the first time you join a world. This will ensure that diagram generation happens after MineTweaker scripts are run, so that diagrams reflect the modified recipes. This option is mostly useful for the **GregTech Recipe Debugger** diagram.
-   * Default value: `false`
+ * **generate_diagrams_on_client_connect** *[boolean]*: If `true`, then diagram generation will be delayed until the first time you join a world. This will ensure that diagram generation happens after MineTweaker scripts are run, so that diagrams reflect the modified recipes. This option affects the **GregTech Circuits** and **GregTech Recipe Debugger** diagrams.
+   * Default value: `true`
    * **Requires a Minecraft restart!**
  * **hard_disabled_diagram_groups** *[string list]*: A list of diagram group IDs which will be hard-disabled and not even initialized. This option is intended to fix compatibility with old versions of mods, which cause a crash during diagram group initialization due to being too old. You should not need to modify this option unless you are getting a crash.
    * Default value: `[]`
