@@ -33,4 +33,4 @@ Language files can be found [here](https://github.com/D-Cysteine/nei-custom-diag
  * Chinese (a little outdated)
  * English
 
-Note that other languages are not yet supported by the config (file or in-game).
+Note that the config file and in-game config menu are currently only available in English.
