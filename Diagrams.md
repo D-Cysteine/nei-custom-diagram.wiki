@@ -44,17 +44,6 @@ Unfortunately, due to mod limitations, this diagram doesn't work at all on serve
 
 ---
 
-### GregTech Material Parts
-
-Default visibility: `ALWAYS_SHOWN`\
-Requires mod: **GregTech 5U GTNH Edition**
-
-[[/images/GregTechMaterialParts.png]]
-
-This diagram displays commonly-used items and fluids for a GregTech material. It also displays blast furnace information, for materials that require a blast furnace to be smelted.
-
----
-
 ### GregTech Circuits
 
 Default visibility: `ALWAYS_SHOWN`\
@@ -66,6 +55,17 @@ Optional mod: **Bartworks**
 This diagram displays an overview of all circuit lines, as well as a detailed view of circuit assembling machine recipes for each circuit.
 
 Circuit assembling machine recipes are collapsed together, so that you can see all possible combinations of input components on one page rather than having to scroll through each individual combination. Some combinations may be invalid, though.
+
+---
+
+### GregTech Material Parts
+
+Default visibility: `ALWAYS_SHOWN`\
+Requires mod: **GregTech 5U GTNH Edition**
+
+[[/images/GregTechMaterialParts.png]]
+
+This diagram displays commonly-used items and fluids for a GregTech material. It also displays blast furnace information, for materials that require a blast furnace to be smelted.
 
 ---
 
