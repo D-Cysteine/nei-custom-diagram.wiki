@@ -48,6 +48,7 @@ Unfortunately, due to mod limitations, this diagram doesn't work at all on serve
 
 Default visibility: `ALWAYS_SHOWN`\
 Requires mod: **GregTech 5U GTNH Edition**\
+Optional mod: **GTNH Core Mod**\
 Optional mod: **Bartworks**
 
 [[/images/GregTechCircuits.png]]
