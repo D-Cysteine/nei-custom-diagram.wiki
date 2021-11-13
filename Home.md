@@ -7,6 +7,7 @@ but should work elsewhere too, though some diagrams may not work.
  * *[Required]* **Minecraft** `1.7.10`
  * *[Required]* **Forge** `10.13.4.1614`
  * *[Required]* [**NotEnoughItems**](https://github.com/GTNewHorizons/NotEnoughItems) `1.7.10-2.1.13-GTNH` or later
+ * *[Optional]* [**GTNH Core Mod**](https://github.com/GTNewHorizons/NewHorizonsCoreMod)
  * *[Optional]* [**GregTech 5U GTNH Edition**](https://github.com/GTNewHorizons/GT5-Unofficial)
  * *[Optional]* [**Bartworks**](https://github.com/GTNewHorizons/bartworks)
  * *[Optional]* [**DetravScannerMod**](https://github.com/GTNewHorizons/DetravScannerMod)
