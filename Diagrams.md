@@ -4,6 +4,7 @@ These diagrams are enabled by default:
  * [**Ender Storage Chest Overview**](#ender-storage-chest-overview)
  * [**Ender Storage Tank Overview**](#ender-storage-tank-overview)
  * [**GregTech Circuits**](#gregtech-circuits)
+ * [**GregTech Lenses**](#gregtech-lenses)
  * [**GregTech Material Parts**](#gregtech-material-parts)
  * [**GregTech Material Tools**](#gregtech-material-tools)
  * [**GregTech Ore Processing**](#gregtech-ore-processing)
@@ -56,6 +57,17 @@ Optional mod: **Bartworks**
 This diagram displays an overview of all circuit lines, as well as a detailed view of circuit assembling machine recipes for each circuit.
 
 Circuit assembling machine recipes are collapsed together, so that you can see all possible combinations of input components on one page rather than having to scroll through each individual combination. Some combinations may be invalid, though.
+
+---
+
+### GregTech Lenses
+
+Default visibility: `ALWAYS_SHOWN`\
+Requires mod: **GregTech 5U GTNH Edition**
+
+[[/images/GregTechLenses.png]]
+
+This diagram displays precision laser engraver lenses and their recipes, grouped by lens color. It also shows you which recipes are shared by all lenses of a color, and which are specific to a particular lens: the latter will be marked with an asterisk.
 
 ---
 
