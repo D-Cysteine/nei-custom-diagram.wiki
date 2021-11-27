@@ -67,7 +67,7 @@ Requires mod: **GregTech 5U GTNH Edition**
 
 [[/images/GregTechLenses.png]]
 
-This diagram displays precision laser engraver lenses and their recipes, grouped by lens color. It also shows you which recipes are shared by all lenses of a color, and which are specific to a particular lens: the latter will be marked with an asterisk.
+This diagram displays precision laser engraver lenses and their recipes, grouped by lens colour. It also shows you which recipes are shared by all lenses of a colour, and which are specific to a particular lens: the latter will be marked with an asterisk.
 
 ---
 
@@ -125,7 +125,7 @@ Default visibility: `DISABLED`
 
 [[/images/ForgeOreDictionary.png]]
 
-This diagram displays Forge ore dictionary names and synonyms for a selected item. This is mostly useful for recipe development, but can be handy in a few other cases, such as showing all GregTech circuits of the same tier, or finding out the color of a GregTech lens.
+This diagram displays Forge ore dictionary names and synonyms for a selected item. This is mostly useful for recipe development, but can be handy in a few other cases, such as showing all GregTech circuits of the same tier, or finding out the colour of a GregTech lens.
 
 ---
 
@@ -183,4 +183,4 @@ Default visibility: `DISABLED`
 
 [[/images/DebugRuler.png]]
 
-This diagram helps with measuring distances. Each colored segment is 10 pixels. This is mostly useful for mod development, but the diagram can also show raw NBT data for any item, which is sometimes useful.
+This diagram helps with measuring distances. Each coloured segment is 10 pixels. This is mostly useful for mod development, but the diagram can also show raw NBT data for any item, which is sometimes useful.
