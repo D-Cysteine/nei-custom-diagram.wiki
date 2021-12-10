@@ -10,6 +10,7 @@ but should work elsewhere too, though some diagrams may not work.
  * *[Optional]* [**GTNH Core Mod**](https://github.com/GTNewHorizons/NewHorizonsCoreMod)
  * *[Optional]* [**GregTech 5U GTNH Edition**](https://github.com/GTNewHorizons/GT5-Unofficial)
  * *[Optional]* [**Bartworks**](https://github.com/GTNewHorizons/bartworks)
+ * *[Optional]* [**GT++**](https://github.com/GTNewHorizons/GTplusplus)
  * *[Optional]* [**DetravScannerMod**](https://github.com/GTNewHorizons/DetravScannerMod)
  * *[Optional]* [**EnderStorage**](https://github.com/GTNewHorizons/EnderStorage)
 
