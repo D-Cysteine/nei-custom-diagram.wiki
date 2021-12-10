@@ -49,8 +49,7 @@ Unfortunately, due to mod limitations, this diagram doesn't work at all on serve
 
 Default visibility: `ALWAYS_SHOWN`\
 Requires mod: **GregTech 5U GTNH Edition**\
-Optional mod: **GTNH Core Mod**\
-Optional mod: **Bartworks**
+Optional mods: **GTNH Core Mod**, **Bartworks**
 
 [[/images/GregTechCircuits.png]]
 
@@ -86,7 +85,7 @@ This diagram displays commonly-used items and fluids for a GregTech material. It
 
 Default visibility: `ALWAYS_SHOWN`\
 Requires mod: **GregTech 5U GTNH Edition**\
-Optional mod: **DetravScannerMod**
+Optional mods: **GT++**, **DetravScannerMod**
 
 [[/images/GregTechMaterialTools.png]]
 
@@ -98,7 +97,7 @@ This diagram displays GregTech tools that are actually craftable for a GregTech 
 
 Default visibility: `ALWAYS_SHOWN`\
 Requires mod: **GregTech 5U GTNH Edition**\
-Optional mod: **Bartworks**
+Optional mods: **Bartworks**, **GT++**
 
 [[/images/GregTechOreProcessing.png]]
 
