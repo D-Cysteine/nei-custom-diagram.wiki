@@ -173,6 +173,7 @@ for details. Here's what the icons on the menu will show you:
  4. View showing recipes which have colliding inputs (one recipe's input is a subset of the other). The colliding recipes will be shown adjacent to each other.
  5. View showing recipes which either do nothing, or only void some of their inputs (the recipe's output is a subset of the input).
  6. View showing recipes which contain differing numbers of cells in their inputs and their outputs.
+ 7. View showing recipes which contain small / tiny dusts, or nuggets, in their inputs or outputs.
 
 ---
 
