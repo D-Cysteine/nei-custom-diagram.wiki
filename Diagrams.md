@@ -16,6 +16,7 @@ These diagrams are disabled by default:
  * [**GregTech Ore Prefixes**](#gregtech-ore-dictionary)
  * [**GregTech Recipe Debugger**](#gregtech-recipe-debugger)
  * [**Debug Ruler**](#debug-ruler)
+ * [**NBT Viewer**](#nbt-viewer)
 
 ---
 
@@ -184,3 +185,13 @@ Default visibility: `DISABLED`
 [[/images/DebugRuler.png]]
 
 This diagram helps with measuring distances. Each coloured segment is 10 pixels. This is mostly useful for mod development, but the diagram can also show raw NBT data for any item, which is sometimes useful.
+
+---
+
+### NBT Viewer
+
+Default visibility: `DISABLED`
+
+[[/images/NbtViewer.png]]
+
+This diagram pretty-prints NBT, to make it easier to read.
