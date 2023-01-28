@@ -38,3 +38,16 @@ Each diagram group can be configured to be shown under various conditions. Here 
  * `SHOW_ON_CTRL`: The diagram group will usually be hidden, but will be shown if you hold `<Ctrl>` when looking up a component in NEI. This is useful for hiding a seldom-used diagram group.
  * `HIDE_ON_CTRL`: The diagram group will usually be shown, but will be hidden if you hold `<Ctrl>` when looking up a component in NEI. This is useful for when you're using the diagram as a jumping-off point to look up more things in NEI: you don't want the diagram to be shown again when you're looking up something that's already in the diagram, so hold `<Ctrl>` to hide it.
  * `DISABLED`: The diagram group will not be generated. This will save CPU and RAM usage during start-up, but you will have to restart Minecraft to re-enable the diagram group.
+
+### Diagram-Specific Options
+
+Whether changing these options requires a restart depends on the diagram.
+
+#### NBT Viewer
+
+Restart required: `no`
+
+ * **nbt_viewer_small_text** *[boolean]*: Enables drawing smaller text in the NBT Viewer diagram.
+   * Default value: `true`
+ * **nbt_viewer_newline_values** *[boolean]*: Enables drawing values on a separate line in the NBT Viewer diagram.
+   * Default value: `true`
