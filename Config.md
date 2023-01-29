@@ -50,6 +50,6 @@ Whether changing these options requires a restart depends on the diagram.
 Restart required: `no`
 
  * **nbt_viewer_small_text** *[boolean]*: Enables drawing smaller text in the NBT Viewer diagram.
-   * Default value: `true`
+   * Default value: `false`
  * **nbt_viewer_newline_values** *[boolean]*: Enables drawing values on a separate line in the NBT Viewer diagram.
-   * Default value: `true`
+   * Default value: `false`
