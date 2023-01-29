@@ -16,8 +16,10 @@ These options are all safe to change without requiring a restart.
    * Default value: `[]`
    * **Requires a Minecraft restart!**
    * Entries in this option should have the form `neicustomdiagram.diagramgroup.<mod name>.<diagram group name>` (no spaces, all lower-case)
- * **scroll_speed** *[int]*: Sets the diagram vertical scroll speed, in pixels. Use a negative value to invert the scroll direction.
+ * **mouse_scroll_speed** *[int]*: Sets the mouse scroll wheel scroll speed, in pixels. Use a negative value to invert the scroll direction.
    * Default value: `12`
+ * **keyboard_scroll_speed** *[int]*: Sets the keyboard arrow keys scroll speed, in pixels. Use a negative value to invert the scroll direction.
+   * Default value: `36`
  * **show_empty_diagrams** *[boolean]*: Enables showing empty (or mostly empty) diagrams. This is mostly useful for development or debugging.
    * Default value: `false`
  * **show_ids** *[boolean]*: Enables showing ID numbers in tooltips and text labels. Shown IDs include item ID, item metadata, and fluid ID; some diagrams may also show other IDs if this option is enabled.
